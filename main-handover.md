@@ -16,9 +16,10 @@
 7. [Adding Features](#adding-features)
 8. [Debugging & Tracing Bugs](#debugging--tracing-bugs)
 9. [Common Issues & Solutions](#common-issues--solutions)
-10. [Anti-Patterns (What NOT to Do)](#anti-patterns-what-not-to-do)
-11. [Known Bugs & Limitations](#known-bugs--limitations)
-12. [Reference](#reference)
+10. [How to](#how-to)
+11. [Anti-Patterns (What NOT to Do)](#anti-patterns-what-not-to-do)
+12. [Known Bugs & Limitations](#known-bugs--limitations)
+13. [Reference](#reference)
 
 ---
 
@@ -796,6 +797,15 @@ Completion flag set
 
 **Similar bugs to watch for:**
 - [Related issue pattern]
+
+---
+
+## How To
+
+- [Add Feature](runtime/how-to/add-feature.md) — Practical "As Simple As That" guide for adding features
+- [Custom Development](runtime/how-to/custom-development.md) — Patterns and rules for custom development
+- [Fix Bugs](runtime/how-to/fix-bugs.md) — Bug triage and fix process
+
 
 <!-- Add 3-5 more diverse case studies -->
 
