@@ -1,0 +1,68 @@
+
+	- Runtime:
+		- What it is?
+		- What it actually is?
+			- What it is to me?
+		- How to add features?
+			- Guide: As simple as that
+			- Best Practices
+		- How to trace bugs?
+			- Shortcuts
+				- Completion
+			- If tracing the bug took over 2-3 hours, take a break. Most of the times of taking a break from tracing, works!
+			- 
+		- Concepts:
+			 - Expressions
+		- What not to do
+			- Don't put any AI generated code inside bluntly
+			- Don't do anything new that is existing in a different way just because your logic is better, you add more layers to debug for next developers or youself perhaps.
+			- Don't think Dynamic at first, think Static then think Dynamic
+			
+	- NPC:
+		- What I do
+			- Tracing logs to Detect issues
+		- Things to look for:
+			- Memory Leak issues
+		- Proceed with Caution
+			- Update directly on the server
+			- Delete logs just because they are big
+			- Stopping services
+			- Keep in mind that you need to copy the edits you did to the repo you are working at
+			- Updating data at the Database, I won't support doing any updates, always ask DB team.
+	- SHJ:
+		- What I do
+			- Tracing logs to Detect issues
+		- Things to do:
+			- Ask DevOps (for me: Mustafa) to know which server to work on
+			- Do the VPN dance (I will include the template)
+			- 
+	- RAK:
+		- What I do
+			- Tracing logs to Detect issues
+	
+	
+	My References:
+		- Jamil has the best knowledge at AL-Khwarizmi, so you should consult him before making anything you are not sure about.
+		- Rasha is the one to go for anything DB related.
+		- 
+	
+	
+	Deployments:
+		- Always be polite to DevOps
+		- Make sure every environment has it's branch, and don't mix branches together
+		- Always do Pull Requests, they track and log changes for you, they also show you changes and you will be able to review them before
+		- Ask QA to confirm Edits before even merging let alone sending an email
+			;my iconic email deployment template;
+			Hello <$SystemAdminName>,
+			
+			Could you please deploy a new build at <$ENV> Production Links for these systems:
+				- <$SystemOneFE>: branch<$branch_name>
+				- <$SystemOneBE>: branch<$branch_name>
+				- <$SystemTwoBE>: branch<$branch_name>
+			Regards,
+			<$YourName>
+		- When something is working locally but is not on the server, it's ok to run the docker container and check it the same as the DevOps
+	Recurring Issues that happens at AL-Khwarizmi:
+		- 
+		
+		
