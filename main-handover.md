@@ -1,6 +1,6 @@
 # Runtime System - Complete Handover Guide
 
-> **Last Updated:** [Date]  
+> **Last Updated:** 21/10/2025  
 > **Author:** Talha  
 > **Status:** 🚧 Work in Progress
 
@@ -26,18 +26,17 @@
 ## Overview
 
 ### What It Is (Business Perspective)
-<!-- Explain what Runtime does from a business/product perspective -->
-<!-- Example: Runtime is our survey/form builder library that allows... -->
+Runtime is our super dynamic survey/form library -if that fits- that renders our designed forms, validations and logic. It accepts metadata and business rules as an input and at Runtime -Pun Intended- it spins out a form that represents the business within the metadata. There is no limit for complexity, it's as dynamic as it gets.
 
 **Purpose:**
-- [Primary business purpose]
-- [Who uses it]
-- [Why it exists]
+- Main purpose is to Render surveys that are built from the Designer. 
+- Mainly Used by Departments of Statistics 
+- It exists to collect data in a dynamic-elegant way and also to put us in pain.
 
 **Current Status:**
-- Age: [How old is it?]
-- Maintenance mode? Active development? Legacy?
-- Future plans: [Migration planned? Will it be replaced?]
+- Age: Since 2013
+- Under Maintenance, Active development, Legacy
+- Future plans: Replaced by something better hopefully.
 
 ---
 
