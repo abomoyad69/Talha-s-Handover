@@ -1,0 +1,109 @@
+	- Group Index and Data Presistance (Second Module):
+		keywords: do we really want to do it in the tree way
+		Desc:
+			Group Index is simply put, the absoloute path of the current record.
+			
+			it's main purpose is to track the records and know where records at in the data object.
+			
+			lets say I have a simple survey for census, the survey business structure is done like this, Building as main group, it's direct child group is the floor group, then the child of the floor is the family group, then at last we have the memebers group who are related to the family.
+			
+			So sequnce is like this: Building => Floor => Family => Member.
+			
+			Example from current Runtime records:
+				A member has this as 
+				groupIndex: 1.0,98687351637.1,87659237412.0,67893798171.3
+				
+				This means that this is the fourth Member and it's found at the current building inside the second floor (index = 1) at the first family there (index=0) and the member is the fourth in sequnce (index=3)
+				
+				if we want to write this in key based, which is the new way I suggest we handle Runtime data paths into, it will look like this:
+				
+				Building,Floor[1],Family[0],Member[3]
+				
+				group names will be fetched dynamically according to metadata
+				
+				The indexes approach might be better and easier to trackBy.
+				
+				
+		
+				
+		Each record at the survey should be tracked according to it's group and relativity.
+		
+		Each Record must have it's reference ID when it's a child, for example if I have a parent object like this: {
+			"ID": 3124,
+			"name": "parent",
+			"Children": [
+				{
+					"ID": 12341,
+					"REF_ID": 3124
+				}
+			]
+		}
+		
+		Group Index help us with the where condition when writting rules, to know which record to affect or read it's data, for example:
+		
+		#1: If I want to write a rule that works only for the first record at the group (index=0), business example: only the first record can be the "Head of Household, رب الأسرة". Here I used the group index for the condition.
+		
+		#2: If I want to hide a question at the second row (index=1) on a matrix when a condition is met. business example: Could be anything that choses indexes and do an action to them.
+
+		Data is stored in an object at Runtime a global object called Elements, it is stored in a tree like architecture. for example:
+		{
+			"ID": 3124,
+			"name": "Cool Parent",
+			"status": 2,
+			"Children": [
+				{
+					"ID": 12341,
+					"REF_ID": 3124,
+					"name": "Okay Child",
+					"status": 2,
+					"GrandChildren":[
+						"ID": 54162,
+						"REF_ID": 12341,
+						"name": "The Coolest Grand Child",
+						"status": 3
+					]
+				}
+			]
+		}
+		
+		
+		Each record has a status, the status enum looks like this:
+		{
+			notVisited: 1,
+			visited:2,
+			completed: 3,
+			deleted: 4
+		}
+		
+		Default status for new records is notVisited, and once updated it becomes visited.
+		
+		Once the record is completed, it's status becomes "3" (completed).
+		
+		And once the record is deleted it's never physically deleted, it's logical deleted, and there is no way to return it back.
+		
+		Deleted records are synced along with other statuses.
+		
+		Deleted records are NOT part of any rule execution.
+		
+		There are 3 main dates props along each record:
+		{
+			FirstVisitDate: First Created,
+			EditVisitDate: Updates with each update,
+			EndVisitDate: Once Completed
+		}
+		
+		When record is completed user_id is added for which user completed that record along with SysFlag to know which system completed this record.
+		
+		user_id is null or "-1" if the survey is public.
+		
+		SysFlag enum: 
+		{
+			FieldManagement/Tablet: 1,
+			CallCenter:3,
+			Weblink(public/private): 4
+		}
+		
+		Data is sent as a whole object, not partially.
+		
+		Data should be saved locally in any way espically at public web links, because we used to have a problem with people filling data and saying that they sent it but it get's lost in the way before reaching any of our endpoints.
+		

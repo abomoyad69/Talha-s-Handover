@@ -1,0 +1,32 @@
+	Static page, dynamic page, Data Validation, Settings, Action Path
+	- Rendering: 
+		Every survey must have a title and it might have a logo and it should be present on the screen along with the accessibility options for dark, contrast, light, bigger font, smaller-font and color blind options.
+		
+		The localization button is a must and it should be able to handle how many languages are provided in the JSON.
+		
+		Rendering should also take care of themes and applied assets, like images and font type and font color (fonts are predefined), images for background can be uploaded custom and fetched and displayed at Runtime.
+		
+		Button colors and font colors should be applied on all elements.
+		
+		Header and footer can have custom colors and custom font-color can be decided from predefined values.
+		
+		Data will be rendered the same way it was in the JSON metadata,
+		same sequence, same flow.
+		
+		Simply put, you take metadata and you render it as pages and components on the screen.
+		
+		Each survey has at least one page which is the root group in Khwarizmi terms.
+		
+		Pages can be hidden and shown.
+		
+		Pages can be groups, they are controls by default except for page 1, it's always the main group.
+		
+		Pages can be visually related to pages (also data-wise) example will be provided in the use cases like a dynamic page.
+		
+		Controls should be rendered by type and preview their description with their settings (Visible, Required, Read-only, Hints, Descriptions) also with their validators(min, max, regex) also with the chosen layout (full-row, half-row, aligned left, center, right) with the ability to be unique (API-Check DB on change).
+		
+		Tab Group is a group that you can add records too as much as you put in the group count field which is another questions from type number it's only purpose is to set how many records should be added.
+		
+		Each record in the Tab Group is it's own record and has their own data.
+		
+		I should be able to navigate between pages, either by the breadcrumb or by buttons with navigate to action.

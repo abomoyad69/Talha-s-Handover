@@ -1,0 +1,46 @@
+{
+  id:,
+    desc: {
+    ar: 
+    en:
+    ce:
+  },
+  type: 'text',// html5 inputs as defaults
+  code: 'text_edo'
+  settings: {
+      validations: {
+      required: true,
+      requiredForCompletion: false,
+      maxLength: 420,
+    },
+    formatters: {
+      sepOnThousands: true
+    }
+    props:{
+      visible: false,
+      disabled: true,
+      randomAnswer: false,
+      hideAddBtn: true,
+      hideDeleteBtn: false,
+      hideClearRowDataBtn: true,
+      isUnique: false,
+      isMultipleAnswer: true,
+      isCollapasible: false,
+      isKey: false
+    },
+    layout: {
+      viewMode: 'button'
+    }
+  }
+  style: {
+      props: {
+        width: 100,
+        heigth: 80,
+      },
+      classes: [
+      'w-100', // this means full-row 
+      'd-col' // this is for dir (hor,ver)
+    ],
+  },
+ 
+}
