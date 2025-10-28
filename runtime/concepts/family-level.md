@@ -31,12 +31,12 @@ View / Data access diagram:
 
 Screen View - Group Hierarchy:
     
-    Groups:   Building ───> Floor ───> Family ───> Members
-    │             │          │           │
-    │             │          │           │
-    ├─ Tablet:    ✓          ✓          ✓          ✓
-    ├─ WebLink:   ✗          ✗          ✓          ✓
-    └─ CallCenter:✗          ✗          ✓          ✓
+    System/Group:   Building ───> Floor ───> Family ───> Members
+    │               │               │           │          │
+    │               │               │           │          │
+    ├─ Tablet:      ✓               ✓          ✓          ✓
+    ├─ WebLink:     ✗               ✗          ✓          ✓
+    └─ CallCenter:  ✗               ✗          ✓          ✓
 
 
 ## Implementation notes
