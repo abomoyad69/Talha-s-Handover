@@ -1,44 +1,86 @@
-# Runtime System - Complete Handover Guide
+# Runtime System - Navigation & Overview Guide
 
-> **Last Updated:** 27/10/2025  
+> **Last Updated:** 29/10/2025  
 > **Author:** Talha  
-> **Status:** 🚧 Work in Progress  
-> **Branch:** qatar_prod   
-> **Commit Hash:** 130ae7f866e801378ee16bd00df9e50da018f02e
+> **Status:** Active  
+
+This document serves as your starting point for Runtime system knowledge. It provides high-level context and directs you to detailed documentation for specific topics.
+
+## Quick Navigation
+
+### System Overview
+- [What is Runtime](#what-is-runtime)
+- [Current Status](#current-status-2025)
+- [Key Stakeholders](#key-stakeholders)
+- [Major Clients](#major-clients--projects)
+
+### Technical Architecture
+- [Technical Reality](#the-technical-reality)
+- [Architecture Overview](#architecture--design-considerations)
+- [Technology Stack](#technology-stack)
+- [Development Philosophy](#development-philosophy)
+- [Core Components](#key-components)
+
+### Core Documentation
+- [Runtime Concepts](runtime/concepts/)
+  - [Group Index](runtime/concepts/group-index.md) - Data structure & record tracking
+  - [Family Level](runtime/concepts/family-level.md) - Access levels & view management
+
+### Development
+- [Debugging Guides](runtime/debugging-shortcuts/)
+  - [Completion Issues](runtime/debugging-shortcuts/completion.md)
+  - [Execute All Rules](runtime/debugging-shortcuts/execute-all-rules.md)
+  - [Expressions](runtime/debugging-shortcuts/expressions.md)
+- [How To Guides](runtime/how-to/)
+  - [Add Feature](runtime/how-to/add-feature.md)
+  - [Custom Development](runtime/how-to/custom-development.md)
+  - [Fix Bugs](runtime/how-to/fix-bugs.md)
+
+### Process & Team
+- [Release Management](release-management/)
+  - [Company Process](release-management/company-release.md)
+  - [Client Process](release-management/client-release.md)
+- [Team Directory](reference/contacts.md)
+
+### Tools & Resources
+- [Development Tools](reference/tools-I-use.md)
+- [Common Issues](reference/recurring-issues.md)
+- [Web Development](training/web.dev.md)
+
+### Additional Resources
+- [Known Bugs & Limitations](#known-bugs--limitations)
+- [Anti-Patterns](#anti-patterns-what-not-to-do)
+- [Performance Benchmarks](#performance-benchmarks)
+- [Glossary](#glossary)
 
 ---
 
-## Table of Contents
-1. [Overview](#overview)
-2. [What Runtime Actually Is](#what-runtime-actually-is)
-3. [Technology Stack](#technology-stack)
-4. [Architecture](#architecture)
-5. [Getting Started](#getting-started)
-6. [Core Concepts](#core-concepts)
-7. [Adding Features](#adding-features)
-8. [Debugging & Tracing Bugs](#debugging--tracing-bugs)
-9. [Common Issues & Solutions](#common-issues--solutions)
-10. [How to](#how-to)
-11. [Anti-Patterns (What NOT to Do)](#anti-patterns-what-not-to-do)
-12. [Known Bugs & Limitations](#known-bugs--limitations)
-13. [Reference](#reference)
+## System Context & Status
 
----
+### What is Runtime?
+A dynamic form/survey engine that:
+- Renders complex surveys from metadata
+- Executes business rules and validations
+- Handles data collection across multiple channels
 
-## Overview
+### Current Status (2025)
+- **Age**: 12 years (since 2013)
+- **Phase**: Active maintenance & development
+- **Classification**: Legacy system
+- **Future**: Planned for eventual replacement
 
-### What It Is (Business Perspective)
-Runtime is our super dynamic survey/form library -if that fits- that renders our designed forms, validations and logic. It accepts metadata and business rules as an input and at Runtime -Pun Intended- it spins out a form that represents the business within the metadata. There is no limit for complexity, it's as dynamic as it gets.
+### Key Stakeholders
+- **Primary Users**: Departments of Statistics
+- **Development**: AL-Khawarizmi Team
+- **Support**: See [Team Directory](reference/contacts.md)
 
-**Purpose:**
-- Main purpose is to Render surveys that are built from the Designer. 
-- Mainly Used by Departments of Statistics 
-- It exists to collect data in a dynamic-elegant way and also to put us in pain.
-
-**Current Status:**
-- Age: Since 2013
-- Under Maintenance, Active development, Legacy
-- Future plans: Replaced by something better hopefully.
+### Major Clients & Projects
+- NPC (Qatar)
+- RAK
+- SHJ
+- Economic Survey
+- DOS
+Each client has specific workflows detailed in [Client Release Process](release-management/client-release.md)
 
 ---
 
@@ -51,18 +93,29 @@ Runtime is essentially a **form/survey library** similar to SurveyJS in concept,
 - **Extremely tightly coupled** architecture
 - Focus on the **form library portion only**
 
-### What "Tightly Coupled" Actually Means
+## Architecture & Design Considerations
 
-<!-- This is important - explain what you mean by "so so so tightly coupled" -->
+### Technical Characteristics
+- Built with EJS, jQuery, and vanilla JavaScript
+- Monolithic architecture with tight coupling
+- Performance-oriented design choices
 
-**The coupling problem:**
-- [Specific example of tight coupling]
-- [Why this makes changes difficult]
-- [How this affects development]
+### Key Technical Challenges
 
-**Why it's this way:**
-- [Historical context - why was it built like this?]
-- [Original developers? Evolution over time?]
+**Tight Coupling Impact:**
+- Components are heavily interdependent
+- Changes require system-wide testing
+- Debugging requires broad system knowledge
+
+**Why Understanding This Matters:**
+1. Always check similar implementations before adding features
+2. Test changes extensively across different survey types
+3. Consult Jamil for system-wide impact assessment
+
+### Development Philosophy
+1. **Think Static First**: Start with simple, static solutions before adding complexity
+2. **Follow Existing Patterns**: Avoid creating new patterns when similar ones exist
+3. **Document Changes**: Maintain clear records of modifications for future reference
 
 ### What It Is To Me (Personal Perspective)
 
@@ -84,31 +137,29 @@ Runtime is essentially a **form/survey library** similar to SurveyJS in concept,
 ## Technology Stack
 
 ### Core Technologies
-- **EJS (Embedded JavaScript Templates)**: [Version? How it's used?]
-- **jQuery**: [Version? Primary use cases?]
-- **Vanilla JavaScript**: [ES5? ES6? Browser compatibility requirements?]
+- **EJS (Embedded JavaScript Templates)**: Used for survey rendering and templating
+- **jQuery**: Extensive use for DOM manipulation, events, and AJAX
+- **Vanilla JavaScript**: ES5 with some ES6 features, needs wide browser support
 
-### Dependencies
-<!-- List key libraries/dependencies -->
-- [Library 1]: [Purpose]
-- [Library 2]: [Purpose]
+### Tools You'll Need
+- **Development**: Any tools from [Tools I Use](reference/tools-I-use.md)
+- **Database**: Work with Rasha or Saleh for any DB changes
+- **Deployment**: Coordinate with Ahmad Naser + Mustafa Alyousef (DevOps team)
 
 ### Browser Support
-<!-- What browsers must Runtime support? -->
-- [Browser requirements]
-- [Known browser-specific issues]
+All modern browsers must be supported, with special attention to:
+- Chrome
+- Firefox
+- Safari (iOS especially for field teams)
+- Edge
 
-### Build Process
-<!-- How is Runtime built/compiled? -->
-- Build tool: [Webpack? Gulp? Grunt? None?]
-- Commands:
-  ```bash
-  # Development
-  [command]
-  
-  # Production build
-  [command]
-  ```
+### Development Process
+```mermaid
+flowchart LR
+    A[Local Development] -->|PR| B[QA Environment]
+    B -->|Approved| C[Staging]
+    C -->|Final Check| D[Production]
+```
 
 ---
 
@@ -204,7 +255,22 @@ Data Output (JSON)
 
 ## Core Concepts
 
-### 1. Expressions System
+### 1. Group Index and Data Persistence
+See detailed documentation in [`runtime/concepts/group-index.md`](runtime/concepts/group-index.md)
+
+- Core concept for tracking record location in survey hierarchy
+- Critical for rule targeting and data relationships
+- See implementation examples and stories in the detailed doc
+
+### 2. Family-level View
+See detailed documentation in [`runtime/concepts/family-level.md`](runtime/concepts/family-level.md)
+
+- Controls visibility scope for different user types
+- Critical for CallCenter and WebLink functionality
+- Contains view/data access diagrams and implementation notes
+
+### 3. Expressions System
+See cheatsheet in [`runtime/debugging-shortcuts/expressions.md`](runtime/debugging-shortcuts/expressions.md)
 
 > **⚠️ CRITICAL:** This is one of the most important and unique parts of Runtime
 
@@ -216,21 +282,8 @@ Data Output (JSON)
 **Technical explanation:**
 <!-- Explain how expressions actually work under the hood -->
 
-#### Expression Syntax
-
-<!-- Document the syntax with examples -->
-
-**Basic syntax:**
-```javascript
-// Example 1: Simple expression
-[example]
-
-// Example 2: Conditional expression
-[example]
-
-// Example 3: Calculation
-[example]
-```
+#For full expression syntax, examples, and debugging tips, see:
+- [Expression Cheatsheet](runtime/debugging-shortcuts/expressions.md)
 
 #### How Expressions Are Parsed
 
@@ -633,6 +686,24 @@ Completion flag set
 
 > **Golden Rule:** If tracing takes over 2-3 hours, take a break. Most of the time, breaks work!
 
+### Quick Reference Guides
+We have several debugging shortcut guides for common scenarios:
+
+1. [Completion Issues](runtime/debugging-shortcuts/completion.md)
+   - When completion status isn't working
+   - Multiple nested groups/records
+   - Type mismatches in preloaded data
+
+2. [Execute All Rules](runtime/debugging-shortcuts/execute-all-rules.md)
+   - Finding problematic rules
+   - UI visibility/enable issues
+   - Quick steps to trace rule execution
+
+3. [Expression Problems](runtime/debugging-shortcuts/expressions.md)
+   - Expression syntax reference
+   - Common patterns and examples
+   - Where to set breakpoints
+
 ### Your Debugging Philosophy
 
 <!-- Expand on why the 2-3 hour break rule works -->
@@ -647,16 +718,29 @@ Completion flag set
 
 ### Your Debugging Process
 
+> **Golden Rule:** If tracing takes over 2-3 hours, take a break. Most of the time, breaks work!
+
 #### Step 1: Reproduce the Issue
 
-**Locally or which environment?**
-- [Explanation]
+**Quick Checklist:**
+1. Open the survey (readonly or edit)
+2. Locate problematic element
+3. Inspect element and copy ID
+4. Identify element type (Control, Question, Group)
 
-**How to get reproduction data:**
-- [Where to find survey data]
-- [How to export/import]
+**Common Entry Points:**
+- CallCenter: CallUnit or Revision
+- Admin: Revision
+- Tablet: Field Management building
+- Landing Page: private survey
 
 #### Step 2: Initial Diagnosis
+
+**Key Functions to Check:**
+- `objQuestioneer.ValidateRule`
+- `_JSQuestioner.prototype.ExecuteAllRules`
+- `_JSQuestioner.prototype.getCompletionStatus`
+- `_JSQuestioner.prototype.ChangeValue`
 
 **Questions to ask:**
 - [ ] Is this expression-related?
@@ -689,17 +773,12 @@ Completion flag set
 **Other tools:**
 - [Any other debugging tools or techniques]
 
-### Your Debugging Shortcuts
+### Debugging Shortcuts Reference
 
-> **⚠️ CRITICAL:** These are your secret weapons
-
-#### Shortcut 1: [Name]
-- **When to use:** [Scenario]
-- **What it does:** [Explanation]
-- **How to use:** [Steps or code]
-
-#### Shortcut 2: [Name]
-<!-- Add all your shortcuts -->
+For detailed debugging techniques, see:
+- [Execute All Rules Guide](runtime/debugging-shortcuts/execute-all-rules.md)
+- [Completion Debugging](runtime/debugging-shortcuts/completion.md)
+- [Expression Debugging](runtime/debugging-shortcuts/expressions.md)
 
 ### Common Bug Categories & How to Trace Each
 
@@ -815,6 +894,30 @@ Completion flag set
 ## Common Issues & Solutions
 
 > Quick reference for frequent problems
+
+See [`reference/recurring-issues.md`](reference/recurring-issues.md) for detailed solutions to:
+- Upload Sample issues
+- Email sending problems
+- Survey submission not saving
+- Other common problems
+
+### Release Process References
+- [Company Release Process](release-management/company-release.md)
+- [Client Release Process](release-management/client-release.md) (using NPC as example)
+
+### Tools & Resources
+See [`reference/tools-I-use.md`](reference/tools-I-use.md) for:
+- Diagram tools (Mermaid, PlantUML)
+- Documentation tools
+- Database visualization
+- JSON comparison tools
+
+### Contact Information
+See [`reference/contacts.md`](reference/contacts.md) for the complete team directory including:
+- Core technical team
+- Database experts
+- DevOps team
+- Project-specific support contacts
 
 ### Issue 1: [Name]
 
@@ -1115,36 +1218,35 @@ Completion flag set
 
 ### Contact for Runtime Questions
 
-**Primary:** Jamil (Al-Khwarizmi expert)
-- Email: [email]
-- Slack: [@handle]
-- Best time to reach: [when]
-- His expertise: [What he knows best]
+**Core Team**
+- **Jamil**
+  - Primary expert for AL-Khawarizmi
+  - Go-to person for any system questions
+  - Best overall knowledge and experience
 
-**Secondary:** [Person 2]
-- [Contact info]
-- Their expertise: [What they know]
+- **Database Experts**
+  - **Rasha**: Primary database expert
+  - **Saleh**: Secondary DB expert, Qatar/Iraq focus
 
----
+- **Development Team**
+  - **Hamza Ayyad**: Full-stack developer
+  - **Ziad**: UI/Design lead
+  - **Ahmad Sadieh**: AI features specialist
+  - **Mohammad AlJezawi**: Flutter apps expert
 
-## Document History
+**DevOps Team**
+- **Ahmad Naser & Mustafa Alyousef**
+  - Handle deployments and server infrastructure
+  - Contact for environment issues
 
-| Date | Author | Changes |
-|------|--------|---------|
-| [Date] | [Your name] | Initial creation |
-| [Date] | [Your name] | Added [section] |
+**Project Support**
+- NPC: Abdallah Mudghamash
+- RAK: Noor
+- SHJ: Adham
+- Economic Survey: Bushra
+- DOS: Abd-Alarahman Alabed
+- IRAQ: Mohammad Alhasan
+- KSA: Mais
 
----
 
-## Notes & TODO
-
-<!-- Keep a running list of things you want to add/expand -->
-
-- [ ] Add more expression examples
-- [ ] Record video walkthrough of debugging
-- [ ] Add architecture diagram
-- [ ] [Other TODOs]
-
----
-
-**Remember:** This document is meant to save time and frustration. If something is unclear, it's better to over-explain than under-explain. Future developers will thank you!
+**My Message**  
