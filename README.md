@@ -27,6 +27,7 @@ This document serves as your starting point for Runtime system knowledge. It pro
 - [Runtime Concepts](runtime/concepts/)
   - [Group Index](runtime/concepts/group-index.md) - Data structure & record tracking
   - [Family Level](runtime/concepts/family-level.md) - Access levels & view management
+  - [Landing Page](runtime/concepts/landing-page.md) - Landing Page & Private Survey
 
 ### Development
 - [Debugging Guides](runtime/debugging-shortcuts/)
