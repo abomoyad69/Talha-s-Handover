@@ -21,7 +21,7 @@
     - He is the main developer for Flutter Apps at AL-Khawarizmi (Runtime Hybrid and Map Update)
 
 - **Ziad**
-  - He is the main Designer for Al-Khwarizmi and Runtime, you can consult him or ask him for any styling edits
+  - He is the main Designer for Al-Khwarizmi and Runtime, you can consult him or ask him for any styling edits, and if you want to edit any styles yourself, keep him posted.
 
 - **Ahmad Naser + Mustafa Alyousef**
   - They are the best System-Admin/DevOps team I have ever worked with, ask them about any deployments and servers details 
