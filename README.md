@@ -1235,7 +1235,7 @@ See [`reference/contacts.md`](reference/contacts.md) for the complete team direc
   - **Hamza Ayyad**: Full-stack developer
   - **Ziad**: UI/Design lead
   - **Ahmad Sadieh**: AI features specialist
-  - **Mohammad AlJezawi**: Flutter apps expert
+  - **Mohammad AlJezawi**: Flutter apps expert and a solid Backend Developer
 
 **DevOps Team**
 - **Ahmad Naser & Mustafa Alyousef**

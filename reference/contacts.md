@@ -18,7 +18,7 @@
     - He is the full-stack that implemented most of the AI features at AL-Khawarizmi you can ask him about AI
 
 - **Moahmmad AlJezawi**
-    - He is the main developer for Flutter Apps at AL-Khawarizmi (Runtime Hybrid and Map Update)
+    - He is the main developer for Flutter Apps at AL-Khawarizmi (Runtime Hybrid and Map Update) He is also a solid backend developer
 
 - **Ziad**
   - He is the main Designer for Al-Khwarizmi and Runtime, you can consult him or ask him for any styling edits, and if you want to edit any styles yourself, keep him posted.
