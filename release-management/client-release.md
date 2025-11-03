@@ -4,8 +4,8 @@ Client projects follow a similar process to company releases but with client-spe
 
 ## Branch structure
 - Each client has dedicated branches:
-  - Development branch (e.g., `qatar_prod`) - for active development and QA testing
-  - Release branch (e.g., `qatar_release`) - clean branch for production deployments
+  - Development branch (e.g., `qatar_prod`) - for active development and QA testing at our servers in Amman and it's deployed by Jenkins.
+  - Release branch (e.g., `qatar_release`) - clean branch for production deployments at NPC-Doha servers and deployed by DevOps.
 - Keep branches separate to enable rollbacks and maintain a clean release history
 
 ## Testing environments
