@@ -24,7 +24,7 @@
   - He is the main Designer for Al-Khwarizmi and Runtime, you can consult him or ask him for any styling edits, and if you want to edit any styles yourself, keep him posted.
 
 - **Loai Shehadeh**
-  - He is a solid Frontend Developer and an Export in RBAC
+  - He is a solid Frontend Developer and an Expert in RBAC
 
 
 - **Edrees Hajashab**
