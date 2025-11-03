@@ -15,10 +15,10 @@
   - He is the  Full-Stack wizard that can work on any project, you can ask him about Al-Khawarizmi too
 
 - **Ahmad Sadieh**
-    - He is the full-stack that implemented most of the AI features at AL-Khawarizmi you can ask him about AI
+    - He is the full-stack that implemented most of the AI features at AL-Khawarizmi you can ask him about AI and any development parts
 
 - **Moahmmad AlJezawi**
-    - He is the main developer for Flutter Apps at AL-Khawarizmi (Runtime Hybrid and Map Update) He is also a solid backend developer
+    - He is the main developer for Flutter Apps at AL-Khawarizmi (Runtime Hybrid and Map Update) He is also a backend developer
 
 - **Ziad**
   - He is the main Designer for Al-Khwarizmi and Runtime, you can consult him or ask him for any styling edits, and if you want to edit any styles yourself, keep him posted.

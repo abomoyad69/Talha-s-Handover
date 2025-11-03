@@ -25,3 +25,14 @@
 - **[JSON Editor Online](https://jsoneditoronline.org/)**
   - JSON comparison tool
   - Side-by-side JSON analysis
+
+## Tablet Reviewer Tools
+- **[Vysor](https://www.vysor.io/)**
+  - Needs to be installed on both tablet and laptop
+  - Enables device screen mirroring and control
+
+- **[ScrCpy](https://github.com/Genymobile/scrcpy)**
+  - Personal favorite for Android device control
+  - Much faster performance than alternatives
+  - Easy installation process
+  - Display and control your Android device
