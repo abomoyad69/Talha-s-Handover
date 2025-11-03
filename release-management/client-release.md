@@ -36,3 +36,36 @@ Client projects follow a similar process to company releases but with client-spe
 - Release branch only receives approved, tested changes
 - Main project QA is your hero/go-to person for project questions
   for me personally:  Abdallah Mudaghamash is the one
+
+## Deployment Request Email Template
+
+Use the template below when asking the system/admin team to deploy a client release to production. Replace the placeholders with real values before sending. This is my iconic email deployment template:
+
+```text
+Subject: <$ENV> Deployment
+
+Hello <$SystemAdminName>,
+
+Could you please deploy a new build at <$ENV> Production Links for these systems:
+   - <$SystemOneFE>: branch<$branch_name>
+   - <$SystemOneBE>: branch<$branch_name>
+   - <$SystemTwoBE>: branch<$branch_name>
+Changes:
+   - Change Number 1
+   - Change Number 2
+   - Change Number 3
+
+Regards,
+<$YourName>
+```
+
+Placeholders:
+- `<$SystemAdminName>` — the deployment/ops contact
+- `<$ENV>` — environment name (e.g., NPC Qatar)
+- `<$SystemOneFE>` / `<$SystemOneBE>` / `<$SystemTwoBE>` — system names (front-end / back-end)
+- `<$branch_name>` — git branch to deploy (e.g., `qatar_release`)
+- `<$YourName>` — your full name
+
+Notes:
+- Include ticket/PR numbers in the Changes list when possible.
+- If any database migrations are required, call them out separately by mentioning them.
