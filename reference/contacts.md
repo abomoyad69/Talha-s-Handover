@@ -12,7 +12,7 @@
   - He is the Database of Al-Khawarizmi after Rasha and he is the main DB engineer at Qatar/Iraq
 
 - **Hamza Ayyad**
-  - He is the wizard that can work on any project, you can ask him about Al-Khawarizmi too
+  - He is the  Full-Stack wizard that can work on any project, you can ask him about Al-Khawarizmi too
 
 - **Ahmad Sadieh**
     - He is the full-stack that implemented most of the AI features at AL-Khawarizmi you can ask him about AI
@@ -22,6 +22,14 @@
 
 - **Ziad**
   - He is the main Designer for Al-Khwarizmi and Runtime, you can consult him or ask him for any styling edits, and if you want to edit any styles yourself, keep him posted.
+
+- **Loai Shehadeh**
+  - He is a solid Frontend Developer and an Export in RBAC
+
+
+- **Edrees Hajashab**
+  - He is a solid Frontend Developer and soon to be EL-Backo 
+
 
 - **Ahmad Naser + Mustafa Alyousef**
   - They are the best System-Admin/DevOps team I have ever worked with, ask them about any deployments and servers details 
