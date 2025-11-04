@@ -30,11 +30,14 @@
 - **Edrees Hajashab**
   - He is a very solid Frontend Developer and soon to be EL-Backo 
 
+- **Anas Shamasneh**
+  - He is the GIS Department in the company, ask him about any GIS aspect/topic
+
 
 - **Ahmad Naser + Mustafa Alyousef**
   - They are the best System-Admin/DevOps team I have ever worked with, ask them about any deployments and servers details and always tell them what .env files or configs you edited.
 
-## Support Teams for each projects
+## Support Teams for each project/client
 
 - **NPC**: Abdallah Mudghamash
 - **RAK**: Noor
