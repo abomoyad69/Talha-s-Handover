@@ -1,1 +1,10 @@
-There's a screen. Add the runtime backings. Call system underscore parameters. And that screen reflects the table of the database code system and the code parameters. The screen lets you update the values of the, let's say, global variables of the system, global settings of the system. As easy as it could get. And that's it. You can find it. You can find it at. At the route system dash parameters. 
+# System Parameters
+
+The System Parameters screen exposes runtime-backed configuration values (the database table of system parameters). Use this screen to view and update global settings used by Runtime — for example feature toggles, timeouts, integration endpoints, and other operational knobs.
+
+Location
+- Route: `/system-parameters`
+- Example local URL: `http://localhost:3006/system-parameters`
+
+Notes
+- This screen is intended for operational tuning. Structural or code changes should be made through the normal development and release workflow.
