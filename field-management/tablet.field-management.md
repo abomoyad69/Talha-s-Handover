@@ -19,18 +19,18 @@ The Tablet application is the Field Workers' native app and serves as a compleme
 
 ### Backend
 - Small, modular codebase with very focused modules
-- Serial module is the largest component
+- Survey module is the largest component
 - Easy to debug and extend with new features
-- Works with offline spatial data from `GEO_DIST` table
+- Works with offline spatial data from `GEO_DIST` table fetched as GeoJSON
 
 ### Data Storage
 
 The application generates a **GeoPackage file** containing:
 - Survey answers for each building/feature
 - Geospatial data (polygons, points, landmarks, lines)
-- All data needed for offline work
+- All data needed for offline work including metadata and settings/configs
 
-**Note:** See the Field-Management document for more details about GeoPackage.
+**Note:** See the [GeoPackage](concepts/geopackage.md) document for more details.
 
 ---
 
@@ -46,12 +46,12 @@ The application generates a **GeoPackage file** containing:
 2. **Version Checking**
    - Each sync validates version compatibility
    - Versions stored in `app_versions` table
-   - Version number displayed in application and Sync Lock screen
+   - Version number displayed in application and Sync Log screen
 
 3. **Data Upload**
-   - Application syncs data server by server
-   - Backend processes each server's data individually
-   - Confirms successful sync once complete
+   - Application syncs data (survey/building) by (survey/building)
+   - Backend processes each (survey/building)'s data individually
+   - Confirms successful sync once complete all
 
 4. **Movement Tracking**
    - Tracks field worker position (X/Y coordinates or Lat/Long)
@@ -59,13 +59,13 @@ The application generates a **GeoPackage file** containing:
 
 ### Sync Control Flags
 
-Multiple flags control sync behavior, found in `system_parameters` table:
+Multiple flags control sync behavior, found in [System Parameters](../runtime/concepts/system-parameteres.md) table:
 - Stop sync completely
 - Stop sync partially
 - Lock sync
 - Enable metadata cache
 
-**Note:** This is the only part of the system that uses stored procedures.
+**Note:** Get Survey Meta Data is the only part of the system that uses stored procedures.
 
 ---
 
@@ -75,6 +75,7 @@ The tablet application heavily depends on:
 - Settings provided by Field-Management
 - Work areas assigned through Field-Management
 - Remote feature capabilities
+- GeoJSON from GEO_DIST table
 
 ---
 
@@ -82,18 +83,19 @@ The tablet application heavily depends on:
 
 ### Application Debugging
 
+Refer to the iOS and Android debugging guides for detailed instructions.
+
 Location depends on operating system:
-- **iOS:** Check iOS debugging folder
-- **Android:** Check Android debugging folder
+- **iOS:** [Check iOS debugging guide](../tablet-debugging/ios-debugging.md)
+- **Android:** [Check Android debugging guide](../tablet-debugging/android-debugging.md)
 - Available for both Windows and Mac
 
-Refer to the iOS and Android debugging guides for detailed instructions.
 
 ### Backend Debugging
 
 - Small, focused modules make debugging straightforward
 - Easy to add new features
-- Flags determine which parts of sync process execute:
+- Arrays determine which parts of sync process execute:
   - Merge operations
   - Update operations
   - Insert operations
@@ -107,7 +109,7 @@ Refer to the iOS and Android debugging guides for detailed instructions.
 To update the application version:
 1. Update version number in `app_versions` table
 2. New version displays in application
-3. Version also visible in Sync Lock screen
+3. Version also visible in Sync Log screen
 
 ---
 
@@ -122,8 +124,8 @@ To update the application version:
 - Contains physical files at the backend
 
 #### 2. Runtime Service
-- Sends HTML, CSS, and JavaScript to tablet application
-- Renders content in WebView of native application
+- Sends HTML, CSS, and JavaScript to tablet application bundled in a zip file and gets sent  
+- Renders content in WebView of native application using the metadata and settings/configs provided
 
 ---
 
@@ -135,6 +137,8 @@ The application communicates with the runtime through WebView events.
 
 #### Example: File Store Event
 
+#### Search for "fileStore" at the Runtime code and you will find it
+
 **Use Case:** Uploading a picture from runtime
 
 1. User uploads picture from runtime side
@@ -142,29 +146,11 @@ The application communicates with the runtime through WebView events.
 3. Native app stores file on physical device
 4. Native app returns absolute path to runtime
 5. Path sent to backend
-6. File stored in survey assets/uploads
-7. File retrievable through tablet services (mentioned above)
+6. File stored in survey-assets-uploads folder you can find it in Configs.json
+7. File retrievable through tablet services (mentioned above) (sandbox)
 
 **Check Events:** Review any events documentation for complete list of available events.
 
----
-
-## System Parameters
-
-**Database Table:** `system_parameters`
-
-System parameters control various application behaviors:
-- Sync control flags
-- Metadata caching
-- Partial sync options
-- Lock mechanisms
-
-Parameters are:
-- Fetched from database
-- Logic executed at runtime
-- Control feature availability and behavior
-
----
 
 ## Data Flow Summary
 

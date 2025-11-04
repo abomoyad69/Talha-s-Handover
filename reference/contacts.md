@@ -26,7 +26,6 @@
 - **Loai Shehadeh**
   - He is an amazing Frontend Developer and an Expert in RBAC
 
-
 - **Edrees Hajashab**
   - He is a very solid Frontend Developer and soon to be EL-Backo 
 

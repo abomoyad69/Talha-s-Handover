@@ -129,14 +129,6 @@ Map Update is a specialized survey type exclusive to Field-Management:
 
 ---
 
-## Additional Resources
-
-- **GeoPackage:** A platform-independent SQLite-based format for geospatial data
-- **Leaflet:** Open-source JavaScript library for interactive maps
-- **ArcGIS REST Services:** Web services for accessing GIS data and functionality
-
----
-
 ## Raw Notes (Original Document)
 
 ```
