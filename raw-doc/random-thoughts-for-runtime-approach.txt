@@ -1,0 +1,47 @@
+Hello Everyone,
+I'd like to contribute some thoughts
+
+Regarding the Technology Choice:
+I believe Angular is well-suited for our needs, particularly with modern features like Signals for reactivity and NgRx for state management (which is Redux-inspired). Since Angular is already part of our stack, we can leverage existing team knowledge while modernizing our architecture.
+Current Runtime Challenges:
+The main issue isn't jQuery syntax itself - the code is readable to anyone with JavaScript experience. The real challenge is the unclear flow and how components interact across different contexts (basic elements, grids/matrices, tabs, pages, on-change events, preloaded data).
+
+I wrote an email a while ago of how the Runtime needs architecture more than code. With good architecture anyone can implement, I could share it with you.
+
+Angular's Advantages for Our Case:
+Angular provides natural solutions for our core components:
+
+Completion: Reactive dynamic forms with built-in validation tracking
+Visibility/Disability: Custom directives for centralized logic
+Settings Visible/Disable/Enable: Form-level control management
+Expressions: Can be Structured with human-readable implementation (like you read English)
+Data Validations: Native form validators or even predefined/custom can be applied easily to Dynamic Forms
+Rule Engine: Modular service with survey-state management leveraging NgRx, reusable across contexts 
+Rendering: Component-based templates with unified class structure with the help of Angular components 
+
+Critical Point - HOLD_JSON:
+The JSON mapper should do fine till we agree to change the Database structure to match the new JSON.
+My Proposed Approach:
+
+Design flowcharts for complex business cases using our most common controls (no need for huge surveys, but for common complex scenarios)
+Build a POC integrating all core components together (It could be the same new Repo but with different branches tackling modules one by one or one single main branch and we add features on top of each other in the business-intended-technical-friendly format)
+Once validated, proceed with remaining components (becomes highly repetitive, once you create a solid component for a control the next ones are easier to do)
+
+User Story Structure:
+Each module should be delivered through user stories including: (This is how I wrote the first 2 modules in this structure)
+
+SMART objectives with clear documentation
+Reference examples from current Runtime
+Proposed JSON structure for the new system (it can be tuned along with stories to match any changes or unexpected scenarios)
+Developer-written tests covering edge cases first
+Unit tests as core deliverables
+
+Modular Development Path:
+
+Rendering Module - Static/dynamic pages, validation, settings
+Group Index & Data Persistence - Data structure and storage approach
+Rule Engine - State management and execution flow
+Visibility/Disable/Enable - Control logic
+Expressions - Language and evaluation
+
+This approach supports both tactical relief (technology upgrade) and strategic goals (clean architecture) without losing momentum hopefully.

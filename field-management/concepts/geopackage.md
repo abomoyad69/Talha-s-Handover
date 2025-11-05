@@ -80,7 +80,7 @@ GeoPackage provides:
 
 **Shape Type Mapping:**
 - Type 3 → POINT (e.g., landmarks, single locations)
-- Type 2 → MULTILINESTRING (e.g., roads, paths)
+- Type 2 → Lines (e.g., roads, paths)
 - Type 1 → POLYGON (e.g., buildings, districts)
 
 **Attribute Fields:**
