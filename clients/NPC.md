@@ -1,9 +1,12 @@
 # NPC — Doha (Qatar)
 
-**Last updated:** 03/11/2025
+
+**Last updated:** 05/11/2025
 
 ## Overview
 NPC (Doha, Qatar) runs the Runtime system on their on-prem servers. The long-term plan is to migrate services to Azure after the Node/Angular rewrite completes and passes QA.
+
+**Department we work with:** National Planning Council [NPC](https://www.npc.qa/en/Pages/default.aspx)
 
 ## Current Status
 - Installation: Al-Khawarizmi Runtime installed on NPC servers
@@ -18,7 +21,7 @@ NPC (Doha, Qatar) runs the Runtime system on their on-prem servers. The long-ter
 - Runtime (NPC environment): https://surveys.npc.qa/Runtime/landing-page/login
 
 ## Key Roles (Project Contacts)
-For day-to-day questions, troubleshooting and deployment coordination, consult the project contacts below and the central team directory in `reference/contacts.md`.
+For day-to-day questions, troubleshooting and deployment coordination, consult the project contacts below and the central team directory in [Contacts](../reference/contacts.md).
 
 - Abdallah Mudaghmash — Lead QA / Business
 - Mohammad Alhasan — Lead QA / Business

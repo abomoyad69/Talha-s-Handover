@@ -46,7 +46,7 @@ flowchart TD
 - `_JSQuestioner.prototype._GetGridColumns`: Manages column structure
 - `_JSGrid.prototype.ChangeValue`: Handles value changes
 
-## Console Debugging Tips 💡
+## Console Debugging Tips
 Hey, you can access both matrix types directly from the console once they're rendered:
 
 ### Old Matrix
