@@ -28,6 +28,10 @@ Concise steps to find and fix record completion issues in Runtime.
 - Inspect objQuestioneer.Elements to find questions (keys start with `Q<id>` like `Q73817481731`) and groups (arrays like `6872173615: []`). Use this to verify values/state per record.
 - If a preload type mismatch is suspected, search for and debug function CheckValidity.
 
+## If the problem appears after loading data / ExecuteGroupsStatus
+- Open _JSQuestioner.prototype.ExecuteGroupsStatus to check what it does
+- Focus on the _JSQuestioner.prototype.__SetGroupVisibiltyStatus function to debug the completion issue and log and track every place that changes the "Completed" flag to false and investigate the reason
+
 ## Nested groups / per-record differences
 - When multiple nested records exist, each record may have different visibility/state. Walk the elements tree (objQuestioneer.Visibility / objQuestioneer.Elements) to compare the problematic record against a working record. A working record can be the first record most of the time.
 
