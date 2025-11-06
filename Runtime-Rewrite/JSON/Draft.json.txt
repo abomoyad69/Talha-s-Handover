@@ -1,10 +1,141 @@
 {
-  id:,
+    id: 123,
     desc: {
-    ar: 
-    en:
+    ar: 'ar'
+    en: 
     ce:
   },
+  pages: [ {
+        "id": "5409345661927",
+        "title": {
+            "ar": "الصفحة 1"
+        },
+        "controls": [
+            {
+                "id": "7761599514868",
+                "desc": {
+                    "ar": "اسمك اييه؟"
+                },
+                "type": "text",
+                "code": "name_for_person",
+                "settings": {
+                    "validations": {
+                        "maxLength": 4000
+                    }
+                },
+                "style": {
+                    "classes": [
+                        "half"
+                    ]
+                },
+                "pageId": "5409345661927",
+                "value": "إدريس نبيل أصحاب"
+            },
+            {
+                "id": "5336690566071",
+                "desc": {
+                    "ar": "تكلم عن نفسك؟"
+                },
+                "type": "textarea",
+                "code": "tell_us_about_yourself",
+                "settings": {
+                    "validations": {
+                        "maxLength": 4000
+                    }
+                },
+                "style": {
+                    "classes": [
+                        "half"
+                    ]
+                },
+                "pageId": "5409345661927",
+                "value": "إني أُحب النوم"
+            },
+            {
+                "id": "8061963550115",
+                "desc": {
+                    "ar": "رقم الهاتف"
+                },
+                "type": "text",
+                "code": "phone_number",
+                "settings": {
+                    "validations": {
+                        "maxLength": 15,
+                        "pattern": "^[0-9]*$"
+                    }
+                },
+                "style": {
+                    "classes": [
+                        "half"
+                    ]
+                },
+                "pageId": "5409345661927",
+                "value": "0778996392"
+            },
+            {
+                "id": "1835697112551",
+                "desc": {
+                    "ar": "العمر"
+                },
+                "type": "number",
+                "code": "age",
+                "settings": {
+                    "validations": {
+                        "min": 15,
+                        "max": 30
+                    },
+                    "props": {
+                        "placeholder": "عمرك يا شخص"
+                    }
+                },
+                "style": {
+                    "classes": [
+                        "half"
+                    ]
+                },
+                "pageId": "5409345661927",
+                "value": 23
+            }
+        ]
+    },
+    {
+        "id": "5190050753161",
+        "title": {
+            "ar": "الصفحة 2"
+        },
+        "controls": [
+            {
+                "id": "8083645548992",
+                "pageId": "5190050753161",
+                "desc": {
+                    "ar": "اكتب هنا نعم"
+                },
+                "type": "text",
+                "code": "just_answer_yes",
+                "settings": {
+                    "validations": {
+                        "pattern": "^نعم$"
+                    }
+                },
+                "style": {
+                    "classes": [
+                        "half"
+                    ]
+                },
+                "value": "نعم"
+            },
+            {
+                "id": "4803140291232",
+                "pageId": "5190050753161",
+                "desc": {
+                    "ar": "اضغط و ارسل"
+                },
+                "type": "button",
+                "action": "submit"
+            }
+        ]
+    }
+],
   type: 'text',// html5 inputs as defaults
   code: 'text_edo'
   settings: {
