@@ -8,7 +8,7 @@ Example structure: Building → Floor → Family → Member.
 
 Numeric example (current Runtime):
 - groupIndex: `1.0,98687351637.1,87659237412.0,67893798171.3`  
-  This means: Building (index 1) → Floor (index 0) → Family (index 1) → Member (index 3) — the 4th Member in that family.
+  This means: Building (Root Group = 1.0) → Floor[98687351637] (index 1) → Family[87659237412] (index 0) → Member[67893798171] (index 3) — It means at that Building, The Second Floor, First Family, 4th Member.
 
 Human-readable/key-based example (proposed):
 - `Building/Floor[1]/Family[0]/Member[3]`  
